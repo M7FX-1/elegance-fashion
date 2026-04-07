@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELEGANCE - أزياء راقية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">ELEGANCE</a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">الرئيسية</a></li>
+                    <li><a href="#collections" class="nav-link">المجموعات</a></li>
+                    <li><a href="#new" class="nav-link">الجديد</a></li>
+                    <li><a href="#about" class="nav-link">من نحن</a></li>
+                    <li><a href="#contact" class="nav-link">اتصل بنا</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <button class="icon-btn"><i class="fas fa-search"></i></button>
+                <button class="icon-btn"><i class="fas fa-shopping-bag"></i><span class="cart-count">2</span></button>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="close-menu" id="closeMenu"><i class="fas fa-times"></i></button>
+        <ul class="mobile-nav-list">
+            <li><a href="#home" class="mobile-nav-link">الرئيسية</a></li>
+            <li><a href="#collections" class="mobile-nav-link">المجموعات</a></li>
+            <li><a href="#new" class="mobile-nav-link">الجديد</a></li>
+            <li><a href="#about" class="mobile-nav-link">من نحن</a></li>
+            <li><a href="#contact" class="mobile-nav-link">اتصل بنا</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1920&q=80')">
+                <div class="hero-content">
+                    <span class="hero-subtitle">مجموعة ربيع 2026</span>
+                    <h1 class="hero-title">أناقة بلا حدود</h1>
+                    <p class="hero-text">اكتشف تشكيلتنا الجديدة من الأزياء الفاخرة</p>
+                    <a href="#collections" class="btn btn-primary">تسوق الآن</a>
+                </div>
+            </div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1920&q=80')">
+                <div class="hero-content">
+                    <span class="hero-subtitle">تشكيلات حصرية</span>
+                    <h1 class="hero-title"> elegance timeless</h1>
+                    <p class="hero-text">أزياء مصممة خصيصاً لك</p>
+                    <a href="#collections" class="btn btn-primary">استكشفوا</a>
+                </div>
+            </div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1445205170230-053b83016050?w=1920&q=80')">
+                <div class="hero-content">
+                    <span class="hero-subtitle">الموضة الكلاسيكية</span>
+                    <h1 class="hero-title">تألقي مع ELEGANCE</h1>
+                    <p class="hero-text">تصاميم فريدة تناسب ذوقك الرفيع</p>
+                    <a href="#collections" class="btn btn-primary">المجموعة</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-nav">
+            <button class="hero-arrow prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+            <button class="hero-arrow next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="hero-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section class="collections" id="collections">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">أحدث التشكيلات</span>
+                <h2 class="section-title">مجموعاتنا</h2>
+            </div>
+            <div class="collection-grid">
+                <div class="collection-card large">
+                    <img src="https://images.unsplash.com/photo-1485968579169-a6f3a8ded5c5?w=800&q=80" alt="فستان رسمي">
+                    <div class="collection-overlay">
+                        <h3>فساتين سهرية</h3>
+                        <a href="#" class="collection-link">تصفح</a>
+                    </div>
+                </div>
+                <div class="collection-card">
+                    <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=800&q=80" alt="بلايز">
+                    <div class="collection-overlay">
+                        <h3>بلايز أنيقة</h3>
+                        <a href="#" class="collection-link">تصفح</a>
+                    </div>
+                </div>
+                <div class="collection-card">
+                    <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&q=80" alt="أزياء">
+                    <div class="collection-overlay">
+                        <h3>ملابس رسمية</h3>
+                        <a href="#" class="collection-link">تصفح</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section class="new-arrivals" id="new">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">جديدنا</span>
+                <h2 class="section-title">أحدث القطع</h2>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae482?w=600&q=80" alt="فستان">
+                        <div class="product-badge">جديد</div>
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-search"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">فستان سهرية فاخر</h3>
+                        <div class="product-price">
+                            <span class="price-new">1,299 ر.س</span>
+                            <span class="price-old">1,599 ر.س</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=600&q=80" alt="حقيبة">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-search"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">حقيبة يد كلاسيكية</h3>
+                        <div class="product-price">
+                            <span class="price-new">849 ر.س</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93?w=600&q=80" alt="إكسسوار">
+                        <div class="product-badge">خصم 20%</div>
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-search"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">إكسسوار ذهبي</h3>
+                        <div class="product-price">
+                            <span class="price-new">349 ر.س</span>
+                            <span class="price-old">449 ر.س</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=600&q=80" alt="حذاء">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-search"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">حذاء كعب عالي</h3>
+                        <div class="product-price">
+                            <span class="price-new">599 ر.س</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?w=600&q=80" alt="ساعة">
+                        <div class="product-badge">جديد</div>
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-search"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">ساعة فاخرة</h3>
+                        <div class="product-price">
+                            <span class="price-new">2,499 ر.س</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80" alt="نظارات">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-search"></i></button>
+                            <button class="action-btn"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">نظارات شمسية</h3>
+                        <div class="product-price">
+                            <span class="price-new">449 ر.س</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="#" class="btn btn-secondary">عرض المزيد</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1558171813-4c088753af8f?w=800&q=80" alt="عن المتجر">
+                </div>
+                <div class="about-content">
+                    <span class="section-subtitle">من نحن</span>
+                    <h2 class="section-title">ELEGANCE</h2>
+                    <p>نقدم لكم أجود الأزياء العالمية التي تجمع بين الأناقة والحداثة. تشكيلة متنوعة من التصاميم الفاخرة التي تناسب جميع الأذواق.</p>
+                    <ul class="about-features">
+                        <li><i class="fas fa-check"></i> تصاميم حصرية</li>
+                        <li><i class="fas fa-check"></i> جودة عالية</li>
+                        <li><i class="fas fa-check"></i> شحن مجاني</li>
+                        <li><i class="fas fa-check"></i> استرجاع سهل</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">تواصل معنا</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">ابق على تواصل</span>
+                <h2 class="section-title">النشرة البريدية</h2>
+            </div>
+            <div class="newsletter">
+                <p>اشترك للحصول على آخر التحديثات والعروض الحصرية</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="بريدك الإلكتروني" required>
+                    <button type="submit" class="btn btn-primary">اشترك</button>
+                </form>
+            </div>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+966 12 345 6789</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>info@elegance.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>الرياض، المملكة العربية السعودية</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>ELEGANCE</h3>
+                    <p>وجهةك الأولى للأناقة الفاخرة</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">من نحن</a></li>
+                        <li><a href="#">المجموعات</a></li>
+                        <li><a href="#">الأسئلة الشائعة</a></li>
+                        <li><a href="#">سياسة الخصوصية</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>خدمة العملاء</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">تتبع الطلب</a></li>
+                        <li><a href="#">الإرجاع والاستبدال</a></li>
+                        <li><a href="#">طرق الدفع</a></li>
+                        <li><a href="#">الشحن والتوصيل</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>معلومات التواصل</h4>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-phone"></i> +966 12 345 6789</li>
+                        <li><i class="fas fa-envelope"></i> info@elegance.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> الرياض</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 ELEGANCE. جميع الحقوق محفوظة</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
